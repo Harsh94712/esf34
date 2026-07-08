@@ -1,0 +1,15 @@
+{
+  "generic": "Something went wrong. Please try again.",
+  "network": "Network error. Please check your connection.",
+  "unauthorized": "Your session has expired. Please sign in again.",
+  "forbidden": "You don't have permission to do that.",
+  "notFound": "The page you're looking for doesn't exist.",
+  "serverError": "Our servers are having a moment. Please try again shortly.",
+  "rateLimited": "Too many attempts. Please wait a moment and try again.",
+  "validation": "Please check the highlighted fields and try again.",
+  "boundary": {
+    "title": "Something went wrong",
+    "subtitle": "An unexpected error occurred. Please refresh the page.",
+    "refresh": "Refresh Page"
+  }
+}

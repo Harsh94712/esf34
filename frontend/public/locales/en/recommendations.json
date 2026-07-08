@@ -1,0 +1,23 @@
+{
+  "title": "Recommendations",
+  "subtitle": "Personalised wellness suggestions for you",
+  "categories": {
+    "breathing": "Breathing",
+    "journaling": "Journaling",
+    "meditation": "Meditation",
+    "article": "Article"
+  },
+  "source": {
+    "ai": "AI Personalised",
+    "rule_based": "Wellness Tip"
+  },
+  "actions": {
+    "markRead": "Mark as read",
+    "generate": "Get new recommendations"
+  },
+  "empty": {
+    "title": "No recommendations yet",
+    "subtitle": "Track your mood daily to receive personalised wellness suggestions"
+  },
+  "unread": "{{count}} new"
+}

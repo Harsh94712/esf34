@@ -1,0 +1,37 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // ── Chat Sessions ──────────────────────────────────────────────────────────
+    match /chatSessions/{sessionId} {
+      allow read, update, delete: if request.auth != null
+                                  && request.auth.uid == resource.data.userId;
+      allow create: if request.auth != null
+                    && request.auth.uid == request.resource.data.userId;
+    }
+
+    // ── Messages ───────────────────────────────────────────────────────────────
+    match /messages/{messageId} {
+      allow read, update, delete: if request.auth != null
+                                  && get(/databases/$(database)/documents/chatSessions/$(resource.data.sessionId)).data.userId == request.auth.uid;
+      allow create: if request.auth != null
+                    && get(/databases/$(database)/documents/chatSessions/$(request.resource.data.sessionId)).data.userId == request.auth.uid;
+    }
+
+    // ── Mood Logs ──────────────────────────────────────────────────────────────
+    match /moodLogs/{logId} {
+      allow read, update, delete: if request.auth != null
+                                  && request.auth.uid == resource.data.userId;
+      allow create: if request.auth != null
+                    && request.auth.uid == request.resource.data.userId;
+    }
+
+    // ── Journal Entries ────────────────────────────────────────────────────────
+    match /journalEntries/{entryId} {
+      allow read, update, delete: if request.auth != null
+                                  && request.auth.uid == resource.data.userId;
+      allow create: if request.auth != null
+                    && request.auth.uid == request.resource.data.userId;
+    }
+  }
+}

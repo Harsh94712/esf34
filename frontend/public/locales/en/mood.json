@@ -1,0 +1,40 @@
+{
+  "title": "Mood Tracker",
+  "checkIn": {
+    "title": "How are you feeling today?",
+    "subtitle": "Take a moment to check in with yourself",
+    "noteLabel": "Add a note (optional)",
+    "notePlaceholder": "What's on your mind?",
+    "submitButton": "Save Check-in",
+    "submitting": "Saving...",
+    "alreadyCheckedIn": "You've already checked in today",
+    "editCheckIn": "Update today's entry",
+    "successMessage": "Mood saved! Keep taking care of yourself."
+  },
+  "scores": {
+    "1": "Very Bad",
+    "2": "Bad",
+    "3": "Neutral",
+    "4": "Good",
+    "5": "Very Good"
+  },
+  "history": {
+    "title": "Mood History",
+    "empty": "No mood entries yet. Check in today!",
+    "viewCalendar": "Calendar view",
+    "viewList": "List view"
+  },
+  "streak": {
+    "title": "Check-in Streak",
+    "days": "{{count}} day",
+    "days_plural": "{{count}} days",
+    "keepItUp": "Keep it up!",
+    "startStreak": "Check in today to start your streak"
+  },
+  "chart": {
+    "title": "Mood Trend",
+    "last7Days": "Last 7 days",
+    "last30Days": "Last 30 days",
+    "noData": "Not enough data yet. Keep checking in!"
+  }
+}

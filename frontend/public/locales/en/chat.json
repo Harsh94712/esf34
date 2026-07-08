@@ -1,0 +1,38 @@
+{
+  "title": "Chat",
+  "newChat": "New Chat",
+  "sessions": {
+    "title": "Conversations",
+    "empty": "No conversations yet. Start your first chat!",
+    "deleteConfirm": "Delete this conversation? This cannot be undone.",
+    "untitled": "New Conversation"
+  },
+  "input": {
+    "placeholder": "Type your message...",
+    "placeholderHi": "अपना संदेश लिखें...",
+    "send": "Send",
+    "sending": "Sending..."
+  },
+  "messages": {
+    "you": "You",
+    "assistant": "MindBridge",
+    "thinking": "Thinking...",
+    "errorSending": "Failed to send message. Please try again."
+  },
+  "language": {
+    "toggle": "Switch language",
+    "current": "Responding in {{lang}}"
+  },
+  "crisis": {
+    "bannerTitle": "You're not alone",
+    "bannerSubtitle": "It sounds like you're going through something difficult. Here are some resources that can help:",
+    "emergency": "Emergency: 112",
+    "viewResources": "View all helplines",
+    "dismiss": "Dismiss"
+  },
+  "empty": {
+    "title": "Start a conversation",
+    "subtitle": "Talk to MindBridge AI about how you're feeling. It's a safe, judgment-free space.",
+    "startButton": "Start Chatting"
+  }
+}

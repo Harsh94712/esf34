@@ -1,0 +1,39 @@
+// ─── Firebase Storage Security Rules ─────────────────────────────────────────
+// Deploy with:  firebase deploy --only storage
+//
+// Rules:
+//   avatars/{userId}/**  — authenticated user can read/write only their OWN folder
+//   Everything else      — deny by default
+
+rules_version = '2';
+service firebase.storage {
+  match /b/{bucket}/o {
+
+    // ── Avatar uploads ──────────────────────────────────────────────────────
+    // Path: avatars/{userId}/{filename}
+    //
+    // READ  — any authenticated user can read any avatar (needed to display
+    //         profile pictures of other users in future social features).
+    // WRITE — only the owner can write to their own folder.
+    //
+    // Additional write constraints:
+    //   • File must be an image (content type starts with "image/")
+    //   • File must be ≤ 5 MB (matches the frontend 5 MB limit)
+    match /avatars/{userId}/{allPaths=**} {
+      allow read: if request.auth != null;
+
+      allow write: if request.auth != null
+                   && request.auth.uid == userId
+                   && request.resource.contentType.matches('image/.*')
+                   && request.resource.size <= 5 * 1024 * 1024;
+
+      allow delete: if request.auth != null
+                    && request.auth.uid == userId;
+    }
+
+    // ── Deny everything else ────────────────────────────────────────────────
+    match /{allPaths=**} {
+      allow read, write: if false;
+    }
+  }
+}

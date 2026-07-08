@@ -1,0 +1,58 @@
+{
+  "app": {
+    "name": "MindBridge AI",
+    "tagline": "आपका द्विभाषी मानसिक स्वास्थ्य साथी"
+  },
+  "nav": {
+    "dashboard": "डैशबोर्ड",
+    "chat": "चैट",
+    "mood": "मूड ट्रैकर",
+    "recommendations": "सुझाव",
+    "profile": "प्रोफ़ाइल",
+    "analytics": "एनालिटिक्स",
+    "wellness": "वेलनेस प्लान्स",
+    "settings": "सेटिंग्स",
+    "help": "सहायता",
+    "menu": "मेनू",
+    "support": "समर्थन",
+    "logout": "लॉग आउट"
+  },
+  "actions": {
+    "save": "सहेजें",
+    "cancel": "रद्द करें",
+    "delete": "हटाएं",
+    "confirm": "पुष्टि करें",
+    "back": "वापस",
+    "next": "आगे",
+    "submit": "जमा करें",
+    "close": "बंद करें",
+    "edit": "संपादित करें",
+    "view": "देखें",
+    "search": "खोजें…",
+    "loading": "लोड हो रहा है...",
+    "tryAgain": "फिर कोशिश करें",
+    "learnMore": "और जानें"
+  },
+  "status": {
+    "loading": "लोड हो रहा है...",
+    "error": "कुछ गड़बड़ हो गई",
+    "empty": "अभी यहाँ कुछ नहीं है",
+    "success": "हो गया!"
+  },
+  "language": {
+    "en": "English",
+    "hi": "हिंदी",
+    "switchTo": "{{lang}} पर स्विच करें"
+  },
+  "time": {
+    "today": "आज",
+    "yesterday": "कल",
+    "daysAgo": "{{count}} दिन पहले",
+    "hoursAgo": "{{count}} घंटे पहले"
+  },
+  "pagination": {
+    "showing": "{{total}} में से {{from}}–{{to}} दिखाए जा रहे हैं",
+    "previous": "पिछला",
+    "next": "अगला"
+  }
+}

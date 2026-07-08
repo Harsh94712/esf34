@@ -1,0 +1,23 @@
+{
+  "title": "सुझाव",
+  "subtitle": "आपके लिए व्यक्तिगत wellness सुझाव",
+  "categories": {
+    "breathing": "श्वास व्यायाम",
+    "journaling": "जर्नलिंग",
+    "meditation": "ध्यान",
+    "article": "लेख"
+  },
+  "source": {
+    "ai": "AI द्वारा",
+    "rule_based": "Wellness टिप"
+  },
+  "actions": {
+    "markRead": "पढ़ा हुआ चिह्नित करें",
+    "generate": "नए सुझाव प्राप्त करें"
+  },
+  "empty": {
+    "title": "अभी कोई सुझाव नहीं",
+    "subtitle": "व्यक्तिगत wellness सुझाव पाने के लिए रोज़ मूड ट्रैक करें"
+  },
+  "unread": "{{count}} नए"
+}

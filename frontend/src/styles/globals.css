@@ -1,0 +1,180 @@
+/* ─── Global Styles ──────────────────────────────────────────────────────────── */
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ─── Base Layer ─────────────────────────────────────────────────────────────── */
+@layer base {
+  *, *::before, *::after {
+    box-sizing: border-box;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    scrollbar-gutter: stable;
+  }
+
+  /* Light mode defaults */
+  body {
+    @apply bg-slate-50 text-slate-900 font-sans antialiased;
+    min-height: 100vh;
+    transition: background-color 0.2s ease, color 0.2s ease;
+  }
+
+  /* Dark mode overrides on <body> */
+  .dark body {
+    @apply bg-slate-950 text-slate-100;
+  }
+
+  /* Focus ring */
+  :focus-visible {
+    @apply outline-2 outline-offset-2 outline-primary-500;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-semibold leading-tight;
+  }
+
+  /* Hindi / Devanagari text */
+  [lang="hi"] {
+    @apply font-devanagari;
+  }
+
+  /* Custom scrollbar — subtle and matches brand */
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+  ::-webkit-scrollbar-track {
+    @apply bg-transparent;
+  }
+  ::-webkit-scrollbar-thumb {
+    @apply bg-slate-300 dark:bg-slate-600 rounded-full;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    @apply bg-slate-400 dark:bg-slate-500;
+  }
+
+  /* Smooth colour transitions for dark-mode toggle */
+  *, *::before, *::after {
+    transition-property: background-color, border-color, color, fill, stroke;
+    transition-duration: 150ms;
+    transition-timing-function: ease;
+  }
+
+  /* But NOT on transforms/opacity — would break animations */
+  [class*="animate-"],
+  [class*="transition-"] {
+    transition-property: revert;
+  }
+}
+
+/* ─── Component Layer ────────────────────────────────────────────────────────── */
+@layer components {
+
+  /* ── Standard card ── */
+  .card {
+    @apply bg-white dark:bg-slate-800/60 rounded-2xl shadow-card
+           border border-slate-100 dark:border-slate-700/60 p-6;
+  }
+
+  /* ── Glassmorphism card ──
+     Use on hero sections, overlays, modals where you want frosted-glass effect.
+     Requires a colourful background behind it to show through. */
+  .glass {
+    @apply rounded-2xl border border-white/20 dark:border-white/10
+           bg-white/70 dark:bg-slate-900/60
+           backdrop-blur-md shadow-glass dark:shadow-glass-dark;
+  }
+
+  /* Stronger glass — for primary hero cards */
+  .glass-strong {
+    @apply rounded-3xl border border-white/30 dark:border-white/10
+           bg-white/80 dark:bg-slate-900/70
+           backdrop-blur-xl shadow-glass dark:shadow-glass-dark;
+  }
+
+  /* ── Page section wrapper ── */
+  .section {
+    @apply py-8 px-4 sm:px-6 lg:px-8;
+  }
+
+  /* ── Gradient text ── */
+  .text-gradient {
+    @apply bg-gradient-to-r from-primary-600 to-accent-500 bg-clip-text text-transparent;
+  }
+
+  /* ── Glow button accent ── */
+  .btn-glow {
+    @apply shadow-glow hover:shadow-glow transition-shadow duration-300;
+  }
+
+  /* ── Scrollbar hidden but functional ── */
+  .scrollbar-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+  .scrollbar-hide::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+/* ─── Utility Layer ──────────────────────────────────────────────────────────── */
+@layer utilities {
+
+  /* Centered flex shorthand */
+  .flex-center {
+    @apply flex items-center justify-center;
+  }
+
+  /* Line-clamp utilities */
+  .line-clamp-2 {
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+
+  .line-clamp-3 {
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+
+  /* Glassmorphism backdrop utility */
+  .backdrop-glass {
+    backdrop-filter: blur(12px) saturate(180%);
+    -webkit-backdrop-filter: blur(12px) saturate(180%);
+  }
+
+  /* Animated gradient background — for loading skeletons */
+  .animate-shimmer {
+    background: linear-gradient(
+      90deg,
+      theme('colors.slate.100') 25%,
+      theme('colors.slate.200') 50%,
+      theme('colors.slate.100') 75%
+    );
+    background-size: 200% 100%;
+    animation: shimmer 1.5s infinite;
+  }
+
+  .dark .animate-shimmer {
+    background: linear-gradient(
+      90deg,
+      theme('colors.slate.800') 25%,
+      theme('colors.slate.700') 50%,
+      theme('colors.slate.800') 75%
+    );
+    background-size: 200% 100%;
+  }
+}
+
+/* ─── Keyframes (outside @layer so they aren't purged) ───────────────────────── */
+
+@keyframes shimmer {
+  0%   { background-position: 200% 0; }
+  100% { background-position: -200% 0; }
+}

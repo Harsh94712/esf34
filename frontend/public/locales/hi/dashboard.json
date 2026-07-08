@@ -1,0 +1,37 @@
+{
+  "title": "डैशबोर्ड",
+  "greeting": {
+    "morning": "सुप्रभात, {{name}} 🌅",
+    "afternoon": "नमस्ते, {{name}} ☀️",
+    "evening": "शुभ संध्या, {{name}} 🌙",
+    "night": "शुभ रात्रि, {{name}} ⭐"
+  },
+  "summary": {
+    "title": "साप्ताहिक सारांश",
+    "averageMood": "इस सप्ताह औसत मूड",
+    "totalCheckIns": "इस महीने चेक-इन",
+    "chatSessions": "चैट सत्र",
+    "streak": "दिन की स्ट्रीक"
+  },
+  "moodTrend": {
+    "title": "मूड ट्रेंड",
+    "noData": "यहाँ अपना मूड ट्रेंड देखने के लिए रोज़ चेक-इन करें"
+  },
+  "recentChat": {
+    "title": "हाल की बातचीत",
+    "empty": "अभी कोई बातचीत नहीं है",
+    "startChat": "बातचीत शुरू करें"
+  },
+  "recommendations": {
+    "title": "आज के सुझाव",
+    "empty": "व्यक्तिगत सुझाव पाने के लिए अपना मूड ट्रैक करें",
+    "viewAll": "सभी सुझाव देखें"
+  },
+  "quickActions": {
+    "title": "त्वरित क्रियाएं",
+    "checkInMood": "चेक इन करें",
+    "startChat": "AI से चैट करें",
+    "viewHistory": "इतिहास देखें",
+    "updateProfile": "प्रोफ़ाइल अपडेट करें"
+  }
+}

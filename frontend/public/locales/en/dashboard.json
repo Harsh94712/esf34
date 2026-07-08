@@ -1,0 +1,37 @@
+{
+  "title": "Dashboard",
+  "greeting": {
+    "morning": "Good morning, {{name}} 🌅",
+    "afternoon": "Good afternoon, {{name}} ☀️",
+    "evening": "Good evening, {{name}} 🌙",
+    "night": "Good night, {{name}} ⭐"
+  },
+  "summary": {
+    "title": "Weekly Summary",
+    "averageMood": "Average mood this week",
+    "totalCheckIns": "Check-ins this month",
+    "chatSessions": "Chat sessions",
+    "streak": "Day streak"
+  },
+  "moodTrend": {
+    "title": "Mood Trend",
+    "noData": "Check in daily to see your mood trend here"
+  },
+  "recentChat": {
+    "title": "Recent Conversations",
+    "empty": "No conversations yet",
+    "startChat": "Start a conversation"
+  },
+  "recommendations": {
+    "title": "Today's Recommendations",
+    "empty": "Check in with your mood to get personalised recommendations",
+    "viewAll": "View all recommendations"
+  },
+  "quickActions": {
+    "title": "Quick Actions",
+    "checkInMood": "Check In",
+    "startChat": "Chat with AI",
+    "viewHistory": "View History",
+    "updateProfile": "Update Profile"
+  }
+}
